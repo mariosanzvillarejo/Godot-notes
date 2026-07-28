@@ -96,14 +96,14 @@ Carpeta reservada automáticamente por Godot para plugins/extensiones que instal
 
 La documentación oficial de Godot recomienda una convención de nombres consistente en todo el proyecto:
 
-|Elemento|Convención|Ejemplo|
-|---|---|---|
-|Carpetas y archivos|`snake_case`|`player_scene.tscn`, `assets/sprites/`|
-|Nodos en el árbol de escena|`PascalCase`|`Player`, `HealthBar`, `MainCamera`|
-|Clases (`class_name`)|`PascalCase`|`class_name Enemy`|
-|Variables y funciones|`snake_case`|`var health_points`, `func take_damage()`|
-|Constantes|`CONSTANT_CASE` (mayúsculas con guion bajo)|`const MAX_SPEED = 300`|
-|Señales|`snake_case`, en pasado o como evento|`signal health_depleted`|
+| Elemento                    | Convención                                  | Ejemplo                                   |
+| --------------------------- | ------------------------------------------- | ----------------------------------------- |
+| Carpetas y archivos         | `snake_case`                                | `player_scene.tscn`, `assets/sprites/`    |
+| Nodos en el árbol de escena | `PascalCase`                                | `Player`, `HealthBar`, `MainCamera`       |
+| Clases (`class_name`)       | `PascalCase`                                | `class_name Enemy`                        |
+| Variables y funciones       | `snake_case`                                | `var health_points`, `func take_damage()` |
+| Constantes                  | `CONSTANT_CASE` (mayúsculas con guion bajo) | `const MAX_SPEED = 300`                   |
+| Señales                     | `snake_case`, en pasado o como evento       | `signal health_depleted`                  |
 
 > [!tip] Por qué separar `snake_case` para archivos de `PascalCase` para nodos Mantener los **archivos** en minúsculas evita problemas al exportar a sistemas operativos sensibles a mayúsculas (ver punto 7). Mantener los **nodos** en `PascalCase` dentro del árbol de escena sigue la misma convención que las clases integradas de Godot (`Node2D`, `CharacterBody2D`), haciendo que tu propio código se sienta consistente con el motor.
 

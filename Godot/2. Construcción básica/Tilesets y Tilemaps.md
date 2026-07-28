@@ -1,4 +1,4 @@
-## 1. Conceptos: TileSet vs TileMapLayer
+## 1. Conceptos: TileSet y TileMapLayer
 
 Son dos cosas distintas que trabajan juntas:
 

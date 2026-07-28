@@ -81,5 +81,5 @@ Cada nivel instancia las piezas comunes en vez de duplicarlas, y `main.tscn` act
 
 ## Ver también
 
-- [[Organizacion de proyecto y estructura de carpetas]]
+- [[Organización del proyecto en carpetas]]
 - [[Tilesets y Tilemaps]]

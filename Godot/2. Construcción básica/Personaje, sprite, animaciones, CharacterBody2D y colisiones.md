@@ -14,12 +14,13 @@ Vamos a construirlo paso a paso, de fuera hacia dentro.
 
 Godot ofrece varios tipos de cuerpo físico en 2D, cada uno pensado para un propósito distinto:
 
-|Nodo|Para qué sirve|
-|---|---|
-|`CharacterBody2D`|Cuerpos que **tú controlas por código** con movimiento propio (jugador, enemigos que patrullan). No reacciona a fuerzas físicas automáticamente.|
-|`RigidBody2D`|Cuerpos gobernados por la **simulación física** del motor (gravedad, impulsos, rebotes) — ideal para objetos como cajas o proyectiles físicos.|
-|`StaticBody2D`|Cuerpos que **no se mueven nunca** (suelo, paredes, plataformas fijas).|
-|`Area2D`|No es un cuerpo físico sólido; **detecta** cuándo algo entra o sale de una zona, sin bloquear el movimiento (monedas, zonas de daño, triggers).|
+| Nodo              | Para qué sirve                                                                                                                                   |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `CharacterBody2D` | Cuerpos que **tú controlas por código** con movimiento propio (jugador, enemigos que patrullan). No reacciona a fuerzas físicas automáticamente. |
+| `RigidBody2D`     | Cuerpos gobernados por la **simulación física** del motor (gravedad, impulsos, rebotes) — ideal para objetos como cajas o proyectiles físicos.   |
+| `StaticBody2D`    | Cuerpos que **no se mueven nunca** (suelo, paredes, plataformas fijas).                                                                          |
+| `Area2D`          | No es un cuerpo físico sólido; **detecta** cuándo algo entra o sale de una zona, sin bloquear el movimiento (monedas, zonas de daño, triggers).  |
+|                   |                                                                                                                                                  |
 
 > [!tip] Por qué el jugador casi siempre es `CharacterBody2D` Un personaje jugable necesita movimiento preciso y predecible controlado por input (saltar exactamente cuando pulsas la tecla, moverse a una velocidad exacta), no el comportamiento "realista pero impredecible" de la simulación física de un `RigidBody2D`. `CharacterBody2D` te da métodos como `move_and_slide()` que gestionan colisiones con el entorno mientras mantienes tú el control total de la velocidad.
 
